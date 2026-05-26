@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0f051d;
+  --color-brand-card: #1a0b2e;
+  --color-brand-item: #240b36;
+  --color-brand-purple: #9d4edd;
+  --color-brand-accent: #3c096c;
+  --color-brand-hover: #7b2cbf;
+  --color-brand-light: #c77dff;
+  --color-brand-green: #2d6a4f;
+}
+
+body {
+  background-color: #0c0418;
+  color: #f1f5f9;
+}
+
+/* Custom scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
